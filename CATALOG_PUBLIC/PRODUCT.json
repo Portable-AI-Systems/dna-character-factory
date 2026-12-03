@@ -26,5 +26,7 @@
   },
   "download": {
     "access": "unavailable"
-  }
+  },
+  "cover_path": "CATALOG_PUBLIC/COVER.png",
+  "cover_sha256": "8dae63cc3eafc07df4b99cd8c619359743804a80575fc32574e6fff572538a04"
 }
