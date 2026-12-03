@@ -4,29 +4,58 @@
   "slug": "dna-character-factory",
   "name": "DNA Character Factory",
   "subtitle": "Create Specialized AI Characters and Agents",
-  "description": "Define specialized AI characters, assistants and agents.",
+  "description": "Design a reusable AI specialist from a problem, brief or existing character. Define its mission, knowledge, actions and limits before building a portable character environment.",
   "status": "in-preparation",
   "presentation": {
-    "audience": "Creators designing specialized AI assistants or agents.",
+    "audience": "Trainers, consultants and creators designing AI specialists, mentors and fictional characters.",
     "features": [
-      "Define a specialized role.",
-      "Specify behavior and operational boundaries.",
-      "Structure a reusable character profile."
+      "Establish the audience, problem and desired result.",
+      "Research the role when source access is available.",
+      "Approve a character DNA before building the operating environment.",
+      "Plan the character card, activation text, essential skills and quality checks."
     ],
     "workflow": [
-      "Identify the character's purpose.",
-      "Define its capabilities and boundaries.",
-      "Prepare its operating instructions."
+      "Give the role a specific audience and a repeatable job.",
+      "Review the proposed identity, knowledge and actions.",
+      "Approve the DNA and request a small end-to-end trial before export."
     ],
     "outputs": [
       "Character profile",
       "Capability description",
       "Operating instructions"
+    ],
+    "version_label": "In preparation · Private candidate 1.0.1",
+    "quick_start": "**Private evaluation only.** If you already have the authorized candidate ZIP, attach it to an AI chat that can read archives. On a compatible host, sending the ZIP starts the workflow. If it does not, ask the assistant to read START.md and the required local resources, or extract the archive manually.\n\n1. Give the role a specific audience and a repeatable job.\n2. Review the proposed identity, knowledge and actions.\n3. Approve the DNA and request a small end-to-end trial before export.\n\n```text\nDesign a specialist who helps independent architects organize supplier quotes. Start with discovery and a preliminary DNA card. Do not build until I approve it.\n```\n\nThis is an illustrative request, not evidence of an independently observed run.",
+    "sections": [
+      {
+        "title": "Who it is for",
+        "text": "Trainers, consultants and creators designing AI specialists, mentors and fictional characters."
+      },
+      {
+        "title": "What it does",
+        "text": "- Establish the audience, problem and desired result.\n- Research the role when source access is available.\n- Approve a character DNA before building the operating environment.\n- Plan the character card, activation text, essential skills and quality checks."
+      },
+      {
+        "title": "From brief to result",
+        "text": "1. Give the role a specific audience and a repeatable job.\n2. Review the proposed identity, knowledge and actions.\n3. Approve the DNA and request a small end-to-end trial before export."
+      },
+      {
+        "title": "Expected outputs",
+        "text": "- Character profile\n- Capability description\n- Operating instructions"
+      },
+      {
+        "title": "Compatibility and limits",
+        "text": "Research, images, files and ZIPs depend on host permissions and tools. The factory does not guarantee persistent memory, independent execution or automatic publishing."
+      },
+      {
+        "title": "Release and access",
+        "text": "**Candidate 1.0.1.** Independent runtime validation remains pending. The public listing is still in preparation. No public ZIP, standalone skill, or Master Prompt download is approved here. This guide and the example above describe intended behavior."
+      }
     ]
   },
   "download": {
     "access": "unavailable"
   },
   "cover_path": "CATALOG_PUBLIC/COVER.png",
-  "cover_sha256": "8dae63cc3eafc07df4b99cd8c619359743804a80575fc32574e6fff572538a04"
+  "cover_sha256": "6a643c5869f3dae290f940f33a71d9a515694564db8fa6a6e9924fc45290386c"
 }
