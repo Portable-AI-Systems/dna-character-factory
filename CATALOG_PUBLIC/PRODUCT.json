@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "publish": true,
+  "slug": "dna-character-factory",
+  "name": "DNA Character Factory",
+  "subtitle": "Create Specialized AI Characters and Agents",
+  "description": "Define specialized AI characters, assistants and agents.",
+  "status": "in-preparation",
+  "presentation": {
+    "audience": "Creators designing specialized AI assistants or agents.",
+    "features": [
+      "Define a specialized role.",
+      "Specify behavior and operational boundaries.",
+      "Structure a reusable character profile."
+    ],
+    "workflow": [
+      "Identify the character's purpose.",
+      "Define its capabilities and boundaries.",
+      "Prepare its operating instructions."
+    ],
+    "outputs": [
+      "Character profile",
+      "Capability description",
+      "Operating instructions"
+    ]
+  },
+  "download": {
+    "access": "unavailable"
+  }
+}
